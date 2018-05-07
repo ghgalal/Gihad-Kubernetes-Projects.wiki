@@ -1,9 +1,12 @@
 Installation problems that I faced while installing OCP Origin on GCP Compute Engine
 
 ###  Problem 1: SSH issues
-I faced the following error whenever I tried to SSH from one VM instance to another
+I faced the following error whenever I tried to SSH from one VM instance to another:
+
 debug1: Authentications that can continue: publickey,gssapi-keyex,gssapi-with-mic,password
 
+Also if you try to run the cluster deployment, you will get this error
+fatal: [openshift-master]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added 'openshift-master,10.142.0.4' (ECDSA) to the list of known hosts.\r\nPermission denied (publickey,gssapi-keyex,gssapi-with-mic).\r\n", "unreachable": true}
 
 SSH is required for the installation to work, so I did the following
 
