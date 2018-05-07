@@ -1,6 +1,6 @@
 Installation problems that I faced while installing OCP Origin on GCP Compute Engine
 
-# Problem 1: SSH issues
+###  Problem 1: SSH issues
 I faced the following error whenever I tried to SSH from one VM instance to another
 debug1: Authentications that can continue: publickey,gssapi-keyex,gssapi-with-mic,password
 
