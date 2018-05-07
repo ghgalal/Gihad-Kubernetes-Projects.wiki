@@ -4,5 +4,5 @@ Some of them are basic but it could be useful because it will avoid you an unnec
 
 So far, I have worked on the following:
 * On-premise kubernetes using kubeadm 
-* Openshift Container Platform using Openshift Origin 3.9
+* [Openshift](Openshift-Origin-3.9)Container Platform using Openshift Origin 3.9
 
