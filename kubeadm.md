@@ -9,6 +9,6 @@ _docker info | grep -i cgroup
 > The connection to the server localhost:8080 was refused - did you specify the right host or port?
 
 Make sure that you execute the step after kubeadm init, I had to do it two times for some reason
-_mkdir -p $HOME/.kube_
-_sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config_
-_sudo chown $(id -u):$(id -g) $HOME/.kube/config_
+_mkdir -p $HOME/.kube
+_sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
+_sudo chown $(id -u):$(id -g) $HOME/.kube/config
