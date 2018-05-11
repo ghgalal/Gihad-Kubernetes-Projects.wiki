@@ -10,7 +10,5 @@ _docker info | grep -i cgroup
 
 Make sure that you execute the step after kubeadm init, I had to do it two times for some reason
 _mkdir -p $HOME/.kube_
-
 _sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config_
-
 _sudo chown $(id -u):$(id -g) $HOME/.kube/config_
